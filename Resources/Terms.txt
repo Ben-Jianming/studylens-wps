@@ -1,0 +1,345 @@
+# course|variants|gloss|explanation
+db|primary key,primary keys|主键|一列或多列组成的键。它能唯一标识表中的每一行，且不能为空。
+db|foreign key,foreign keys|外键|引用另一张表或同一张表中某个键的一组列。例如，选课表用学号关联学生表。
+db|candidate key,candidate keys|候选键|能唯一标识一行的最小属性集合。再删掉其中任何一个属性，就无法保证唯一性。
+db|composite key,composite keys|组合键|由多个属性共同组成的键。
+db|superkey,superkeys,super key|超键|能够唯一确定一个元组的属性集合，可能包含多余属性。
+db|functional dependency,functional dependencies|函数依赖|X → Y 表示如果两行的 X 值相同，那么它们的 Y 值也必须相同。
+db|partial dependency,partial dependencies|部分依赖
+db|transitive dependency,transitive dependencies|传递依赖
+db|referential integrity|参照完整性|例如，一条选课记录引用的非空学号必须能在学生表里找到。
+db|entity integrity|实体完整性
+db|data integrity|数据完整性
+db|data redundancy,redundancy|数据冗余|同一事实在多处重复保存，修改时可能需要同时更新多行。
+db|relational database,relational databases|关系型数据库
+db|database management system,dbms|数据库管理系统
+db|entity relationship,entity-relationship|实体联系
+db|relational model|关系模型
+db|normalisation,normalization|规范化|根据数据之间的依赖关系组织表，减少不必要的重复和更新异常。
+db|third normal form,3nf|第三范式
+db|second normal form,2nf|第二范式
+db|first normal form,1nf|第一范式
+db|normal form,normal forms|范式
+db|update anomalies,update anomaly|更新异常
+db|insertion anomaly,insert anomaly|插入异常
+db|deletion anomaly,delete anomaly|删除异常
+db|database,databases|数据库
+db|transaction,transactions|事务|被当作一个整体执行的一组数据库操作。
+db|atomicity|原子性
+db|consistency|一致性
+db|isolation|隔离性
+db|durability|持久性
+db|attribute,attributes|属性|在关系表中，通常对应一列。
+db|schema,schemas|模式|描述数据库结构的定义。包括表、属性、约束等。
+db|relation,relations|关系|在关系模型中，可把一个关系理解为一张由元组构成的表。
+db|tuple,tuples|元组|对应关系表中的一行。
+db|column,columns|列
+db|row,rows|行
+db|table,tables|表
+db|key,keys|键
+db|constraint,constraints|约束
+db|query,queries|查询
+db|join,joins|连接
+db|left join,left outer join|左外连接
+db|inner join|内连接
+db|group by|分组
+db|order by|排序
+db|null|空值|通常表示未知或缺失，不等于 0 或空字符串。
+db|entity,entities|实体
+db|uniquely identifies,uniquely identify|唯一标识|只凭这个值就能确定是哪一条记录。
+db|references,referencing,reference|引用|通过对应的键值建立联系。
+db|decomposition,decomposing,decompose|分解
+db|preserving,preserve|保留
+db|sql|结构化查询语言
+db|fd,fds|函数依赖|Functional dependency 的缩写。
+db|pk|主键
+db|fk|外键
+os|operating system,operating systems|操作系统|负责管理硬件资源，并向应用程序提供服务。
+os|critical section,critical sections|临界区|访问共享资源、需要控制并发访问的一段代码。
+os|mutual exclusion|互斥|对于同一互斥保护范围，同一时刻只允许一个执行者进入临界区。
+os|race condition,race conditions|竞态条件|程序结果取决于多个操作发生的时序。
+os|process synchronization,process synchronisation|进程同步
+os|synchronization,synchronisation|同步|协调多个执行者的执行顺序。
+os|shared resource,shared resources|共享资源
+os|holds the lock,hold the lock,holding the lock|持有锁
+os|lock,locks|锁
+os|semaphore,semaphores|信号量
+os|process,processes|进程|正在执行的程序实例，有自己的执行状态和资源。
+os|thread,threads|线程
+os|deadlock,deadlocks|死锁|例如，两个进程各占用对方需要的资源，同时等待对方释放。
+os|starvation|饥饿|某个进程长期得不到执行机会或所需资源。
+os|page fault,page faults|缺页异常|程序访问某个虚拟页时，系统发现当前页映射无法直接完成这次访问。
+os|virtual memory|虚拟内存
+os|physical memory|物理内存
+os|memory hierarchy|存储层次结构
+os|cache miss,cache misses|缓存未命中
+os|cache hit,cache hits|缓存命中
+os|cache,cache memory|高速缓存
+os|memory|内存
+os|random access memory,ram|随机存取存储器
+os|central processing unit,cpu|中央处理器
+os|control unit|控制单元
+os|arithmetic logic unit,alu|算术逻辑单元
+os|register,registers|寄存器
+os|clock cycle,clock cycles|时钟周期
+os|instruction set,instruction sets|指令集
+os|instruction,instructions|指令
+os|processor,processors|处理器
+os|assembly language|汇编语言
+os|machine code|机器码
+os|program counter|程序计数器
+os|address bus|地址总线
+os|bandwidth|带宽
+os|latency|延迟
+os|input/output,i/o|输入与输出
+os|binary arithmetic|二进制运算
+os|logic gate,logic gates|逻辑门
+os|truth table,truth tables|真值表
+os|two's complement|二进制补码
+os|stack|栈
+os|queue|队列
+os|interrupt,interrupts|中断
+java|object oriented programming,object-oriented programming,oop|面向对象编程
+java|inheritance|继承|子类可以复用并扩展父类的行为。
+java|class,classes|类|描述一类对象具有哪些属性和方法。
+java|object,objects|对象
+java|instance,instances|实例
+java|method,methods|方法
+java|method overriding,overriding,override,overrides|方法重写|子类为父类中可被重写的实例方法提供自己的实现。
+java|method overloading,overloading,overload|方法重载|多个同名方法具有不同的参数列表，只改变返回类型不能构成重载。
+java|garbage collection|垃圾回收
+java|abstract class,abstract classes|抽象类
+java|interface,interfaces|接口
+java|polymorphism|多态
+java|encapsulation|封装
+java|extends|继承
+java|implements|实现接口
+java|constructor,constructors|构造器
+java|array,arrays|数组
+java|return type|返回类型
+java|return,returns|返回
+java|exception,exceptions|异常
+java|exception handling|异常处理
+java|parameter,parameters|形参
+java|argument,arguments|实参
+java|reference,references|引用
+java|variable,variables|变量
+java|data type,data types|数据类型
+java|loop,loops|循环
+java|recursion|递归|在求解过程中调用自身，通常需要在某个基本情形下结束。
+java|base case,base cases|基本情形
+java|recursive,recursively|递归的
+java|subclass,subclasses|子类
+java|superclass,superclasses|父类
+java|compile time,compile-time|编译时
+java|runtime,run time|运行时
+java|source code|源代码
+java|compiler,compilers|编译器
+java|string,strings|字符串
+math|discrete mathematics|离散数学
+math|random variable,random variables|随机变量
+math|expected value,expectation|期望值|随机变量的取值按概率加权后得到的平均值。
+math|sample mean|样本均值
+math|mean|均值
+math|median|中位数
+math|variance|方差
+math|standard deviation|标准差
+math|probability,probabilities|概率
+math|probability distribution|概率分布
+math|conditional probability|条件概率
+math|independent events|独立事件
+math|mutually exclusive|互斥的
+math|sample space|样本空间
+math|confidence interval|置信区间
+math|null hypothesis|原假设
+math|alternative hypothesis|备择假设
+math|significance level|显著性水平
+math|normal distribution|正态分布
+math|binomial distribution|二项分布
+math|permutation,permutations|排列
+math|combination,combinations|组合
+math|random sample|随机样本
+math|equivalence class,equivalence classes|等价类
+math|equivalence relation,equivalence relations|等价关系
+math|binary relation,binary relations|二元关系
+math|relation,relations|关系|从 A 到 B 的二元关系是笛卡尔积 A × B 的一个子集。
+math|reflexive|自反的
+math|symmetric|对称的
+math|antisymmetric|反对称的
+math|transitive|传递的
+math|proposition,propositions|命题
+math|predicate logic|谓词逻辑
+math|propositional logic|命题逻辑
+math|quantifier,quantifiers|量词
+math|negation|否定
+math|conjunction|合取（逻辑与）
+math|disjunction|析取（逻辑或）
+math|implication|蕴含
+math|contrapositive|逆否命题
+math|subset,subsets|子集
+math|union|并集
+math|intersection|交集
+math|cardinality|基数
+math|element,elements|元素
+math|mathematical induction|数学归纳法
+math|proof by contradiction|反证法
+math|for all|对所有…都成立
+math|there exists|存在
+math|independent|独立的
+exam|if and only if,iff|当且仅当|两个方向都要成立。证明等价时，通常要分别证明两个方向。
+exam|only if|只有…才…|A only if B 表示 A 成立可推出 B。B 是 A 的必要条件。
+exam|not necessarily|不一定|留意否定的范围。“不一定成立”允许有时成立、有时不成立。
+exam|at least|至少|包含给出的下界。例如 at least 3 表示 ≥ 3。
+exam|at most|至多|包含给出的上界。例如 at most 3 表示 ≤ 3。
+exam|no more than|不超过
+exam|no less than|不少于
+exam|such that|使得
+exam|in terms of|用…来表示
+exam|with reference to|结合…来说明
+exam|necessary condition|必要条件
+exam|sufficient condition|充分条件
+exam|justify your answer,justify your choice,justify|说明理由|给出结论后，还要写出支持结论的依据。
+exam|derive|推导|写出从已知条件到目标表达式的关键步骤。
+exam|evaluate|求值或评价|根据后面的对象判断。对表达式通常要求求值，对方案通常要求评估。
+exam|determine whether|判断是否
+exam|determine|确定、判断
+exam|identify|指出、识别
+exam|describe|描述
+exam|explain|解释、说明
+exam|compare|比较
+exam|calculate|计算
+exam|prove,show that|证明
+exam|assuming that,assume that|假设
+exam|respectively|分别地
+exam|exactly|恰好
+exam|distinct|互不相同的
+exam|unless|除非
+exam|with respect to|关于、相对于
+exam|except|除…之外
+exam|the following|以下的
+exam|which of the following|以下哪一项
+exam|what does,what do|…是什么意思
+general|mean,means|意思是、意味着
+general|a process of,process of|…的过程
+general|process|过程、处理
+general|simultaneously|同时地
+general|indefinitely|无限期地
+general|reduces,reduce,reducing|减少
+general|improve,improves|改善
+general|prevent,prevents|防止、阻止
+general|consist of,consists of|由…组成
+general|refer to,refers to|指的是
+general|lead to,leads to|导致
+general|accessing,access|访问
+general|associated with|与…相关
+general|in order to|为了
+general|according to|根据
+general|corresponding|相应的
+general|involves,involve|涉及、包含
+general|provide,provides|提供
+general|required,require,requires|需要、要求
+general|requirements|要求、需求
+general|each|每个
+general|multiple|多个的
+general|may|可能、可以
+general|can|能、可以
+general|the|定冠词，指特定的人或事物
+general|an,a|一个、一种
+general|is,are,be,was,were|是、处于
+general|does,do,did|做，或作助动词
+general|it|它
+general|in|在…中
+general|of|…的
+general|to|到、向，或引出不定式
+general|and|和、并且
+general|or|或者
+general|if|如果
+general|not|不、并非
+general|by|通过、由
+general|from|从、来自
+general|that|那个，或引出从句
+general|for|为了、对于
+general|with|与、具有
+db|database systems,database system|数据库系统
+db|enrolments,enrollments|选课记录
+db|module,modules|课程模块
+db|studentid,student id|学号
+db|entity relationship diagram,er diagram|实体联系图
+db|erd,er|实体联系
+db|fd set|函数依赖集
+db|referenced table|被引用的表
+db|referencing table|引用表
+db|unique constraint|唯一性约束
+db|integrity constraint,integrity constraints|完整性约束
+db|index,indexes,indices|索引
+db|view,views|视图
+db|rollback,roll back|回滚
+db|commit|提交
+db|record,records|记录
+os|computer systems,computer system|计算机系统
+os|locality of reference,locality|局部性
+os|temporal locality|时间局部性
+os|spatial locality|空间局部性
+os|main memory|主存
+os|data bus|数据总线
+os|programming language,programming languages|编程语言
+os|address,addresses|地址
+os|program,programs|程序
+os|array,arrays|数组
+os|arithmetic shift,arithmetic shifts|算术移位
+os|logical shift,logical shifts|逻辑移位
+os|floating point,floating-point|浮点
+os|hardware|硬件
+os|software|软件
+os|assembly programming|汇编编程
+java|java programming|Java 编程
+java|java|Java 语言
+java|instance method,instance methods|实例方法
+java|parameter list,parameter lists|参数列表
+java|algorithm,algorithms|算法
+java|divide and conquer,divide-and-conquer|分治法
+java|dynamic programming|动态规划
+java|memoization,memoisation|记忆化
+java|data structure,data structures|数据结构
+java|stack|栈
+java|queue|队列
+java|linked list,linked lists|链表
+java|binary search|二分查找
+java|abstract|抽象的
+java|public|公共的
+java|private|私有的
+java|static|静态的
+java|void|无返回值
+java|int|整数类型
+java|boolean|布尔类型
+java|final|不可再修改、继承或重写|具体作用取决于它修饰的是变量、类还是方法。
+math|hypothesis testing|假设检验
+math|statistics|统计学
+math|graph,graphs|图
+math|vertex,vertices|顶点
+math|edge,edges|边
+math|path,paths|路径
+math|proof,proofs|证明
+math|bijection|双射
+math|injective|单射的
+math|surjective|满射的
+math|number of elements|元素个数
+math|ordered pair,ordered pairs|有序对
+math|cartesian product|笛卡尔积
+math|sample,samples|样本
+math|population|总体
+exam|not allowed|不允许|在考试规则中通常表示禁止。
+exam|submit,submission|提交
+exam|state whether|说明是否
+exam|answer,answers|答案、回答
+exam|in-class test|随堂测验
+exam|exam,examination|考试
+exam|according to the following|根据以下内容
+general|student,students|学生
+general|example,examples|示例
+general|different|不同的
+general|necessary|必要的
+general|corresponds to,correspond to|对应于
+general|data|数据
+general|each other|彼此
+general|efficient,efficiently|高效的、高效地

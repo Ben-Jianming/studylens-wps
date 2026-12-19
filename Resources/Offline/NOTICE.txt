@@ -1,0 +1,11 @@
+StudyLens · Offline translation
+English to Chinese, Argos Translate 1.9, OPUS-MT weights & tokenizer (unchanged)
+Jörg Tiedemann and Santhosh Thottingal (2020), OPUS-MT — Building open translation services for the World.
+https://aclanthology.org/2020.eamt-1.61/
+https://argos-net.com/v1/translate-en_zh-1_9.argosmodel
+SHA256 433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Includes model, metadata, README and sentencepiece.model. Omits Stanza. StudyLens performs sentence segmentation and adjusts selected translated terms.
+CTranslate2 4.9.4, OpenNMT contributors, MIT. https://github.com/OpenNMT/CTranslate2
+SentencePiece 0.2.1, Google Inc., Apache 2.0. https://github.com/google/sentencepiece
+Bundled CPython 3.12.16 for macOS on Apple silicon. No network is used by this engine.

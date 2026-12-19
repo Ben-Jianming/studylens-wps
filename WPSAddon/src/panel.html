@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; worker-src 'none'; child-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>StudyLens · Read</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<div id="layout">
+<header>
+  <div class="bar">
+    <img class="logo" src="lens.png" width="25" height="25" alt="">
+    <strong class="brand">StudyLens</strong>
+    <div class="grow"></div>
+    <button id="reload" class="icon" title="Reload current page" aria-label="Refresh page"><img src="icons/arrows-clockwise.svg" alt=""></button>
+    <button id="options" class="icon" title="Reading settings" aria-label="Reading settings" aria-expanded="false"><img src="icons/gear-six.svg" alt=""></button>
+  </div>
+  <nav aria-label="Views">
+    <button id="read" aria-pressed="true">Read</button>
+    <button id="terms" aria-pressed="false">Key terms</button>
+    <button id="saved" aria-pressed="false">Saved</button>
+  </nav>
+</header>
+<section id="config" hidden aria-label="Reading settings">
+  <div class="flex"><h2>Reading settings</h2><span class="grow"></span><button id="configClose" class="icon" aria-label="Close settings"><img src="icons/x.svg" alt=""></button></div>
+  <label>Open with presentations<input type="checkbox" id="auto" checked></label>
+  <label>Hover and highlight in WPS<input type="checkbox" id="hover" checked></label>
+  <label>Hover delay<select id="dwell"><option value="250">Fast · 0.25 s</option><option value="430">Default · 0.43 s</option><option value="750">Slow · 0.75 s</option></select></label>
+  <p id="hoverNote">Detect text only in the active WPS window. Images stay in memory. Hover in the pane works independently.</p>
+  <label>Subject<select id="course"><option value="auto">Auto</option><option value="db">Databases</option><option value="os">Computer systems</option><option value="java">Java</option><option value="math">Math and statistics</option><option value="general">General English</option></select></label>
+  <label>Text size<select id="size"><option value="normal">Default</option><option value="large">Large</option><option value="larger">Extra large</option></select></label>
+  <p id="contextNote"></p>
+  <label>Use adjacent pages for context<input type="checkbox" id="neighbours" checked></label>
+  <p>Hover over English on a slide, or click inside a text box. Point to Chinese in the pane to locate the English. Click a term to pin it. Press Esc to release it.</p>
+  <p id="storage-note">StudyLens translates locally. Saved words stay in this WPS component.</p>
+</section>
+<section id="position">
+  <div class="flex">
+    <button id="prev" class="icon" title="Previous slide" aria-label="Previous slide"><img src="icons/caret-left.svg" alt=""></button>
+    <span id="counter">Loading</span>
+    <button id="next" class="icon" title="Next slide" aria-label="Next slide"><img src="icons/caret-right.svg" alt=""></button>
+    <span class="grow"></span>
+    <button id="domain" title="Change subject"><span id="courseName">Auto</span><img src="icons/caret-down.svg" alt=""></button>
+  </div>
+</section>
+<div id="helper" hidden>
+  <p id="helperMessage">Start the local translation engine.</p>
+  <button id="wake" type="button">Reconnect</button>
+</div>
+<aside id="word" hidden>
+  <div class="flex">
+    <span id="wordKind">Course term</span>
+    <span class="grow"></span>
+    <button class="tiny" id="single" hidden>Single word</button>
+    <button id="unpin" class="icon" hidden title="Unpin" aria-label="Unpin"><img src="icons/push-pin.svg" alt=""></button>
+    <button id="star" class="icon" title="Save term" aria-label="Save term"><img id="starIcon" src="icons/bookmark-simple.svg" alt=""></button>
+  </div>
+  <div id="term" lang="en"></div>
+  <div id="gloss" lang="zh-Hans"></div>
+  <p id="note" lang="zh-Hans"></p>
+</aside>
+<button id="hint" type="button" title="Adjust hover and subject settings" hidden>Hover over English or click a word on the slide</button>
+<main id="list" tabindex="-1" aria-label="Current page"><div class="empty">Reading slide…</div></main>
+<footer>
+  <span id="status" role="status">Getting ready</span><span class="grow"></span>
+  <button id="bilingual" class="textButton" title="Show or hide translations"><img id="eye" src="icons/eye-slash.svg" alt=""><span id="filterText">Hide Chinese</span></button>
+</footer>
+</div>
+<script src="terms.js"></script><script src="language.js"></script><script src="host.js"></script>
+
+<script src="native-link.js"></script><script src="native.js"></script>
+<script src="linkage.js"></script><script src="panel.js"></script></body></html>

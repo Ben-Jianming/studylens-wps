@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.svg text
+*.icns binary
+*.png binary
+*.pdf binary
+*.gif binary
+WPSAddon/vendor/** linguist-vendored
+WPSAddon/Verification/** linguist-documentation
+docs/assets/** linguist-documentation
+WPSAddon/vendor/Phosphor-MIT.txt text eol=crlf

@@ -1,0 +1,18 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="StudyLensLoad">
+  <ribbon startFromScratch="false">
+    <tabs>
+      <tab id="slWppTab" label="StudyLens">
+        <group id="slWppReading" label="English to Chinese">
+          <button id="slRead" label="Read" onAction="StudyLensAction" getImage="StudyLensIcon" size="large" screentip="Read the current page with Chinese translations. Follow the page as you turn."/>
+          <button id="slTerms" label="Key terms" onAction="StudyLensAction" getImage="StudyLensIcon" size="large" screentip="Show course terms and exam phrases on this page."/>
+          <button id="slSaved" label="Saved" onAction="StudyLensAction" getImage="StudyLensIcon" size="large" screentip="Review the words you saved on this Mac."/>
+        </group>
+        <group id="slWppTools" label="Reader">
+          <button id="slRefresh" label="Refresh" onAction="StudyLensAction" getImage="StudyLensIcon" size="large"/>
+          <button id="slOptions" label="Settings" onAction="StudyLensAction" getImage="StudyLensIcon" size="large"/>
+          <button id="slWindow" label="Pop out" onAction="StudyLensAction" getImage="StudyLensIcon" size="large" screentip="Open this page in a separate WPS window."/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

@@ -1,0 +1,24 @@
+# Build output and machine-specific WPS pairing
+.build/
+dist/
+*.app/
+**/native-link.js
+**/link.json
+**/publish.xml
+*.dmg
+*.zip
+*.whl
+*.argosmodel
+*.tar.gz
+*.py[cod]
+__pycache__/
+.DS_Store
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.key
+*.pem
+*.log
+*.xcuserstate

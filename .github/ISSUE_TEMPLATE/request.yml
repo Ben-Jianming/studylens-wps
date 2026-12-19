@@ -1,0 +1,17 @@
+name: Suggest an improvement
+description: Describe a reading workflow or term that could work better.
+title: "[Request] "
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What are you trying to read?
+      description: Describe the WPS component, subject and task with a made-up example. Leave out private material.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would make that easier?
+    validations:
+      required: true

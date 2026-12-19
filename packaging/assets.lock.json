@@ -1,0 +1,22 @@
+{
+  "ctranslate2": {
+    "name": "ctranslate2-4.9.4-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/df/97/ac18c73f0a710810146873e8993b65bbbe0968064b0b2ba67baad439185a/ctranslate2-4.9.4-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "88720832699ffd033c552fa1d05cf44b4fd50abc1901f0d876eac69fae1cf724"
+  },
+  "sentencepiece": {
+    "name": "sentencepiece-0.2.1-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/19/84/42eb3ce4796777a1b5d3699dfd4dca85113e68b637f194a6c8d786f16a04/sentencepiece-0.2.1-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "d9381351182ff9888cc80e41c632e7e274b106f450de33d67a9e8f6043da6f76"
+  },
+  "python": {
+    "name": "cpython-3.12.16+20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "608715a9847420a9928bdf8d2fb8138b85fdd688880a5f957c25513160597255"
+  },
+  "model": {
+    "name": "translate-en_zh-1_9.argosmodel",
+    "url": "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel",
+    "sha256": "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
+  }
+}
