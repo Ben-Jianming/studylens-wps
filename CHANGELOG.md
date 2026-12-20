@@ -1,5 +1,17 @@
 # Release history
 
+## [Standalone 0.2.0](https://github.com/Ben-Jianming/studylens-wps/releases/tag/standalone-v0.2.0)
+
+First public release of the standalone macOS reader. The WPS add-ins keep their own version numbers.
+
+- Select multiple documents in one file dialog, drop a group into the reader or open a week across course folders.
+- Add files without replacing open documents. Search tabs by name or course and switch with Control-Tab.
+- Keep page, zoom, subject, pinned terms and reading mode per tab. Load pages on demand and limit the cache to four recent documents.
+- Use offline English-to-Chinese lookup, page translation, OCR and a shared local vocabulary list. The ZIP includes the inference runtime and model.
+- Read PDFs and images directly. Opening Office files uses an existing local installation of LibreOffice.
+
+[Download, controls and limitations](Standalone/README.md) · [Build and test](Standalone/README.md#build-and-test)
+
 ## [1.3.0 Beta 1](https://github.com/Ben-Jianming/studylens-wps/releases/tag/v1.3.0-beta.1)
 
 First public Mac beta for WPS Presentation, Writer and PDF.

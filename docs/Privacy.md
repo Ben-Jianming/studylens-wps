@@ -1,4 +1,6 @@
-# What StudyLens processes
+# What StudyLens for WPS processes
+
+For the standalone reader, see [local processing and permissions](../Standalone/README.md#privacy-and-permissions).
 
 StudyLens uses local JavaScript add-ins in WPS and a menu bar app on your Mac. The add-ins do not call a hosted translation API. This description covers StudyLens itself. WPS Office and macOS have their own services and settings.
 

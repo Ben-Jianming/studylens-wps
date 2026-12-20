@@ -1,4 +1,6 @@
-# Build and test on Apple silicon
+# Build and test StudyLens for WPS on Apple silicon
+
+To build the independent macOS reader, follow the [standalone build instructions](../Standalone/README.md#build-and-test).
 
 The official ZIP includes the offline runtime. These steps are for inspecting and reproducing the build.
 

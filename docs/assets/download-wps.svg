@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img" aria-label="Download for WPS">
+  <rect x=".5" y=".5" width="235" height="47" rx="12" fill="#1c3944" stroke="#486370"/>
+  <g fill="none" stroke="#e3fff2" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 14v13m-5-5 5 5 5-5M19 28v5c0 1 .8 2 2 2h14c1.2 0 2-1 2-2v-5"/>
+  </g>
+  <text x="135" y="30" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#fff">Download for WPS</text>
+</svg>

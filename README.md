@@ -2,32 +2,45 @@
   <img src="docs/assets/icon.png" width="92" height="92" alt="">
 </p>
 
-<h1 align="center">StudyLens for WPS</h1>
+<h1 align="center">StudyLens for Mac</h1>
 
 <p align="center">
-  <strong>Read English slides, documents and PDFs with Chinese translations inside WPS.</strong><br>
-  Hover over an English phrase to see its meaning. Point to the Chinese to find it on the page.
+  <strong>Read English course materials with Chinese explanations, entirely offline.</strong><br>
+  Keep a week's readings in tabs or translate directly inside WPS Office.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ben-Jianming/studylens-wps/releases/download/v1.3.0-beta.1/StudyLens-for-WPS-1.3.0-beta.1-arm64.zip"><img src="docs/assets/download.svg" alt="Download for Mac" width="228" height="46"></a>
+  <a href="https://github.com/Ben-Jianming/studylens-wps/releases/download/standalone-v0.2.0/StudyLens-Standalone-0.2.0-arm64.zip"><img src="docs/assets/download-standalone.svg" alt="Download standalone" width="236" height="48"></a>
+  &nbsp;
+  <a href="https://github.com/Ben-Jianming/studylens-wps/releases/download/v1.3.0-beta.1/StudyLens-for-WPS-1.3.0-beta.1-arm64.zip"><img src="docs/assets/download-wps.svg" alt="Download for WPS" width="236" height="48"></a>
 </p>
 
 <p align="center">
-  Apple silicon · macOS 15.2+ · 84.5 MiB · Offline model included<br>
-  <a href="docs/Installation.md">Install</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Ben-Jianming/studylens-wps/releases/tag/v1.3.0-beta.1">Beta release</a> &nbsp;·&nbsp;
-  <a href="docs/Privacy.md">Privacy</a> &nbsp;·&nbsp;
-  <a href="docs/Building.md">Build from source</a>
+  Apple silicon · macOS 15.2+ · Both downloads include the translation model
 </p>
 
-> **Mac beta**  This build is signed locally and has not been notarized by Apple. macOS may block the download from opening. Read the [installation notes](docs/Installation.md#macos-security) first.
+| Choose your edition | Best for | Requirements |
+| --- | --- | --- |
+| [Standalone 0.2.0](Standalone/README.md) · [Release](https://github.com/Ben-Jianming/studylens-wps/releases/tag/standalone-v0.2.0) | Open several files, jump between tabs and collect the same week across courses. | Chinese interface. PDF and images work out of the box. Office documents require LibreOffice. |
+| [WPS 1.3.0 Beta 1](docs/Installation.md) · [Release](https://github.com/Ben-Jianming/studylens-wps/releases/tag/v1.3.0-beta.1) | Read in WPS and follow underlined Chinese terms back to the English text. | WPS Office for Mac with local JavaScript add-ins. |
+
+> Both builds are ad-hoc signed and have no Apple notarization. macOS may prevent them from opening. Review the [standalone](Standalone/README.md#download-and-open) or [WPS](docs/Installation.md#macos-security) installation notes.
+
+## Standalone reader
+
+Press **⌘O** and select multiple files, or choose **按周打开** (Open by week) to find all the Week 2 files across several courses. Click a tab or search the list by title or subject folder. Each tab keeps its own page, zoom, subject and pinned term during the session.
+
+[![StudyLens standalone with eight sample tabs. The reader highlights foreign key in a practice PDF and explains the phrase in Chinese.](docs/assets/reader-tabs.png)](Standalone/README.md)
+
+[Reader controls and examples](Standalone/README.md#read-a-week-of-material) · [Privacy](Standalone/README.md#privacy-and-permissions) · [Build and test](Standalone/README.md#build-and-test)
+
+## Inside WPS Office
 
 ![Illustrated demo of the StudyLens pane. Hovering over foreign key shows 外键. Pointing to 主键 in the translation highlights the second occurrence of primary key in the handout.](docs/assets/reading.gif)
 
 *The StudyLens pane beside a sample handout. The document view and pointer are simulated.*
 
-## Try it on one page
+### Try it on one page
 
 1. Open the [practice PDF](WPSAddon/Verification/StudyLens-Reading.pdf) in WPS Office and choose **StudyLens → Read**.
 2. Rest the pointer on **foreign**. The pane explains **foreign key** as **外键** and shows the sentence in both languages. No dragging or copying.
@@ -36,7 +49,7 @@
 
 For an [image-only PDF](WPSAddon/Verification/StudyLens-Scan.pdf), choose **Scan page** first. Repeat after turning the page. Zooming on the same page keeps the translation and updates the highlight.
 
-## Why the subject matters
+### Why the subject matters
 
 Try pages 2 and 5 of the practice PDF. Both say **“The domain is finite.”** The pages around them change what *domain* means.
 
@@ -47,7 +60,7 @@ Try pages 2 and 5 of the practice PDF. Both say **“The domain is finite.”** 
 
 StudyLens checks the sentence, current page, file name and optional text from neighboring pages. It uses that evidence to select terminology for databases, computer systems, Java, mathematics and statistics. Click the subject beside the page number to override it.
 
-## Where it works
+### Where it works
 
 | WPS component | What you can read | Limits |
 | --- | --- | --- |
@@ -57,7 +70,7 @@ StudyLens checks the sentence, current page, file name and optional text from ne
 
 Keep the pane docked on the right for highlights in the document. When StudyLens cannot match a phrase confidently, it can show the sentence or just the bilingual pane. [See controls and limitations](docs/Reading.md) · [See test results](docs/Verification.md)
 
-## What stays on your Mac
+### What stays on your Mac
 
 The WPS add-ins use a companion in the menu bar for translation, dictionary lookup and optional text recognition. The download includes the model. StudyLens needs no account, API key or remote translation service.
 
@@ -69,4 +82,4 @@ macOS Screen Recording is optional for locating text in the foreground WPS windo
 - [Report a problem](https://github.com/Ben-Jianming/studylens-wps/issues/new/choose) using a synthetic example. Keep private course material out of reports.
 - [Usage and copyright](NOTICE.md) · [Third-party components](docs/Third-party.md)
 
-StudyLens is an independent add-in for WPS Office on Mac. The source is public for inspection. The original work is not offered under an open-source license.
+StudyLens is an independent project. The source is public for inspection. The original work is not offered under an open-source license.

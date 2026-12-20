@@ -8,7 +8,7 @@ body:
   - type: input
     id: versions
     attributes:
-      label: StudyLens, WPS Office and macOS versions
+      label: StudyLens edition, version, macOS and WPS or LibreOffice version if applicable
       placeholder: "1.3.0 Beta 1 / 12.1.29697 / macOS 27.0.1"
     validations:
       required: true
@@ -17,6 +17,8 @@ body:
     attributes:
       label: Where did this happen?
       options:
+        - Standalone reader or tabs
+        - Standalone Office conversion
         - Setup or menu bar
         - Presentation
         - Writer
